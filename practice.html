@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordSmart GCES</title>
+  <link rel="stylesheet" href="style-v1.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>📘 WordSmart GCES</h1>
+        <a href="index.html" class="back-btn">🏠 Back to Dashboard</a>
+      </div>
+      <p>AI Pronunciation Feedback System for Grade 6</p>
+    </header>
+
+    <section id="progress">
+      <p><strong>Words Attempted:</strong> <span id="attempted">0</span></p>
+      <p><strong>Words Correct:</strong> <span id="correct">0</span></p>
+      <p><strong>Streak:</strong> <span id="streak">0</span></p>
+    </section>
+
+    <section id="word-card">
+      <h2 id="word">Hello</h2>
+      <button id="playTTS">🔊 Listen to Pronunciation</button>
+    </section>
+
+    <section id="recording">
+      <h3>🎤 Record Your Pronunciation</h3>
+      <button id="startBtn">Start Recording</button>
+      <button id="stopBtn" disabled>Stop Recording</button>
+    </section>
+
+    <section id="feedback" class="hidden">
+      <h3>AI Feedback</h3>
+      <p id="feedbackText"></p>
+      <div class="actions">
+        <button id="tryAgain">🔁 Try Again</button>
+        <button id="nextWord">➡️ Next Word</button>
+      </div>
+    </section>
+
+    <section id="info">
+      <h4>How It Works</h4>
+      <ul>
+        <li>✨ <strong>Listen:</strong> Tap "Listen to Pronunciation" to hear the correct word.</li>
+        <li>🎤 <strong>Record:</strong> Tap "Start Recording" and speak clearly.</li>
+        <li>🤖 <strong>AI Analysis:</strong> The app gives feedback on your pronunciation.</li>
+        <li>📈 <strong>Adaptive Learning:</strong> Words adapt based on your performance.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Powered by Web Speech API • Prototype Build</p>
+    </footer>
+  </div>
+
+  <script>
+    // 🏠 Back to Dashboard button logic
+    document.getElementById('backToDashboard').addEventListener('click', () => {
+      window.location.href = 'dashboard.html'; // <-- change to your dashboard filename
+    });
+  </script>
+
+  <script src="words.js"></script>
+</body>
+</html>
